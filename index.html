@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket field</title>
+    <style>
+        .field{
+            border: 4px solid rgb(1, 20, 1);
+            height: 600px;
+            background-image: url(images/field2.webp);
+            background-repeat: no-repeat;
+            background-size: cover; 
+           background-position: center;
+        }
+        .bat{
+            transition: transform 0.1s ease-in;
+        }
+        .ball{
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            background-color: red;
+            position: relative;
+            left: 525px;
+            bottom: -30px;
+            transition: transform 1s ease-out 0.2s;
+        }
+        .field:hover .bat{
+            transform: rotate(-60deg);
+            transform-origin: top right;
+        }
+        .field:hover .ball{
+            transform: translate(1000px, -500px);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="field">
+        <img src="images/bat.png" alt="" class="bat">
+        <div class="ball"></div>
+    </div>
+</body>
+</html>
