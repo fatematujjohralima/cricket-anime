@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        @keyframes ping-pong {
+            from{
+                left: 0;
+            }
+            to{
+                left: 600px;
+                background-color: red;
+            }
+        }
+
+        @keyframes bounce {
+            0%{
+                top: 0px;
+                left: 0px;
+            }
+            25%{
+                  left: 150px;
+                  top:200px;
+                  background-color: #ff7675; 
+            }
+            50%{
+                left:300px;
+                top:0px;
+                background-color: #ffeaa7;
+            }
+            100%{
+                left:500px;
+                top:200px;
+                background-color: #ff7675;
+            }
+        }
+
+        .stage{
+            width: 600px;
+            height: 300px;
+            margin: auto;
+            background: linear-gradient(to bottom,#1e272e,#485460);
+            border: 2px solid #74b9ff;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ball{
+            width: 120px;
+            height: 70px;
+            border-radius: 40px;
+            background: linear-gradient(135deg,#ffffff80,#ffffff20);
+            backdrop-filter: blur(6px);
+            position: relative;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+            animation: bounce 3s ease-in-out 1s infinite alternate;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Explore Animation</h2>
+
+    <div class="stage">
+        <div class="ball"></div>
+    </div>
+</body>
+</html>
